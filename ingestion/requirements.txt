@@ -1,0 +1,6 @@
+llama-index
+llama-index-vector-stores-pinecone
+llama-index-embeddings-google
+pinecone-client
+python-dotenv
+google-generativeai
